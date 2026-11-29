@@ -24,22 +24,16 @@
 ### v1.5.0
 
 **High Pour · 高冲倒茶**
-
 通过连续转动旋钮，使茶壶由近杯低位逐渐过渡至高位倒茶，回拧旋钮即可收壶。
 
 **Water & Ripples · 水流与涟漪**
-
 实时呈现茶水流动、滴漏及液面涟漪，液体状态随操作变化。
 
 **Interactive View · 交互视角**
-
 通过触控拖动改变观察角度，从不同视角体验茶艺场景。
 
 **Water State · 水量状态**
-
 在注水与分茶场景之间切换时保留当前水量。
-
-> 液体效果基于简化物理模型实现，并非完整的流体动力学仿真。
 
 ## Basic Controls
 
@@ -55,8 +49,6 @@
 | 静止长按屏幕 · Touch & Hold       | 重置当前场景     |
 
 设备默认进入装有茶水的分茶场景。
-
-如需体验完整的注水过程，可以先切换至注水场景，再长按重置。场景切换不会自动补满水量；重置操作会恢复当前场景的初始水量与观察视角。
 
 ## Hardware
 
@@ -206,11 +198,11 @@ knob-and-tea/
 
 - [x] 物理旋钮交互
 - [x] 屏幕触控交互
-- [ ] 注水与分茶场景切换
 - [x] 水流、滴漏与涟漪效果
 - [x] 高冲倒茶动画
 - [x] 水量状态管理
 - [x] 多角度观察与场景重置
+- [ ] 注水与分茶场景流畅切换
 
 ### Phase 3 — Refinement
 
@@ -264,8 +256,6 @@ This is a source-available project for personal learning, experimentation and no
 Commercial rights to the author's original contributions are reserved. Separate permission is required for commercial use not permitted by the applicable licenses.
 
 未经单独授权，不得将本项目受非商业许可约束的原创内容用于商业产品、批量生产、固件销售或其他超出许可证允许范围的商业活动。
-
-如有商业授权或合作需求，请联系仓库作者。
 
 ---
 
