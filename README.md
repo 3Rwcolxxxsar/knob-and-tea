@@ -3,6 +3,7 @@
 ![Framework](https://img.shields.io/badge/Framework-ESP--IDF-red)
 ![Category](https://img.shields.io/badge/Category-Interactive%20Art-purple)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+
 **An interactive digital tea ritual powered by ESP32-S3, with rotary controls, touch interaction and real-time animation.**
 
 将东方茶艺融入数字交互。转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。
