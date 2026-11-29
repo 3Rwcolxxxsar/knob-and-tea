@@ -1,13 +1,16 @@
 <div align="center">
   
-# Knob & Tea<br>
-**An interactive digital tea ritual powered by ESP32-S3, with rotary controls, touch interaction and real-time animation.**<br>
-将东方茶艺融入数字交互。转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。<br>
+<h1>Knob & Tea</h1><br>
 
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
+  
 ![Platform](https://img.shields.io/badge/Platform-ESP32--S3-blue?style=for-the-badge)
 ![Framework](https://img.shields.io/badge/Framework-ESP--IDF-red?style=for-the-badge)
 ![Category](https://img.shields.io/badge/Category-Interactive%20Art-purple?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
+
+**An interactive digital tea ritual powered by ESP32-S3, with rotary controls, touch interaction and real-time animation.**<br>
+将东方茶艺融入数字交互。转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。<br>
 
 </div>
 
@@ -23,7 +26,11 @@
 
 ## New Features
 
-### v1.5.0
+<h3>v1.5.0&nbsp;
+  <img src= 'https://img.shields.io/badge/LATEST-8C9A76?style=flat-square' alt='latest' height='16'>
+  <br>
+<h6><sub>Nov 30, 2026</sub></h6>
+</h3>
 
 - **High Pour · 高冲倒茶**<br>
   通过连续转动旋钮，使茶壶由近杯低位逐渐过渡至高位倒茶，回拧旋钮即可收壶。
@@ -187,16 +194,20 @@ knob-and-tea/
 
 [tools/](tools/) 提供设备 Canvas 截图、性能测量及电脑端预览工具。其中串口截图脚本依赖 `pyserial`，目前适用于 macOS / Linux。
 
-## Roadmap
+# Roadmap
 
-### Phase 1 — Prototype
+<details>
+<summary><b>Phase 1 — Prototype · 4/4</b></summary> <br>
 
 - [x] 基础茶艺场景与茶壶动画
 - [x] ESP32-S3 硬件适配
 - [x] AMOLED 显示驱动适配
 - [x] 固件编译与设备端运行
 
-### Phase 2 — Interaction
+</details>
+
+<details open>
+<summary><b>Phase 2 — Interaction · 6/7</b></summary>
 
 - [x] 物理旋钮交互
 - [x] 屏幕触控交互
@@ -206,7 +217,10 @@ knob-and-tea/
 - [x] 多角度观察与场景重置
 - [ ] 注水与分茶场景流畅切换
 
-### Phase 3 — Refinement
+</details>
+
+<details open>
+<summary><b>Phase 3 — Refinement · 0/6</b></summary>
 
 - [ ] 优化动画渲染性能
 - [ ] 改进液体运动与物理表现
@@ -214,6 +228,7 @@ knob-and-tea/
 - [ ] 设计独立的设备外壳
 - [ ] 探索环境音效与交互反馈
 - [ ] 探索 DIY Kit 与完整设备方案
+</details>
 
 ## Feedback
 
@@ -229,22 +244,20 @@ knob-and-tea/
 
 本项目是参考原作品效果实现的非官方版本，与原作者不存在官方合作或授权背书关系。
 
-## License
+</details>
 
+<details open>
+<summary><h2>License</h2></summary>
 This is a source-available project for personal learning, experimentation and non-commercial DIY.
 
-### Original Software
-
+### Original Software<br>
 本项目作者有权授权的原创软件代码采用 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。
-
 在遵守许可证条款的前提下，欢迎个人学习、非商业使用、修改与分享。
 
-### Original Assets
-
+### Original Assets<br>
 本项目作者有权授权的原创图片、展示素材及文档采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，另有声明的内容除外。
 
-### Third-party Materials
-
+### Third-party Materials<br>
 第三方代码及组件继续遵循各自的许可证。
 
 - OSPTEK 相关材料：[CC BY 4.0](LICENSE-OSPTEK.txt)
@@ -253,12 +266,12 @@ This is a source-available project for personal learning, experimentation and no
 
 原作品的视频、图片及其他第三方艺术素材不属于本项目重新授权的范围。
 
-### Commercial Use
-
+### Commercial Use<br>
 Commercial rights to the author's original contributions are reserved. Separate permission is required for commercial use not permitted by the applicable licenses.
 
 未经单独授权，不得将本项目受非商业许可约束的原创内容用于商业产品、批量生产、固件销售或其他超出许可证允许范围的商业活动。
-
+</details>
 ---
+
 
 **Made with curiosity, code and a cup of tea.** 🍵
