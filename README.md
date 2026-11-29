@@ -30,7 +30,53 @@ with rotary controls, touch interaction and real-time animation.</h3>
 
 ## Overview
 本项目的硬件方案基于鱼鹰光电的[`ESP32-S3 Demo板`](https://github.com/osptek/devboard-esp32s3_demo)，配合AMOLED转接板使用，显示屏是[`2.14寸480*480 AMOLED`](https://github.com/osptek/display-tft-3.95inch-480x480)，全程无需额外焊接。软件使用鱼鹰光电的在线平台烧录。
-交互使用`ESP32-S3 Demo板`上的`EC11 旋转编码器`（按下、旋转）
+交互使用`ESP32-S3 Demo板`上的[`EC11 旋转编码器`](https://docs.espressif.com/projects/esp-iot-solution/zh_CN/latest/input_device/knob.html)（按下、旋转）
+
+<details>
+<summary><b>EC11 交互能力与官方组件</b></summary>
+
+以下说明常见 A/B 两相增量式 EC11 的硬件能力及可扩展交互，本项目已实现的操作见 [Basic Controls](#basic-controls)。按压相关交互要求具体型号带独立按键，且按键信号已接入 GPIO；每圈脉冲数、机械定位格数和按键配置以实际型号规格为准，可参考 [Alps Alpine EC11E 系列规格](https://tech.alpsalpine.com/e/products/category/encorders/sub/01/series/ec11e/)。
+
+#### 可直接实现：基础输入采集
+
+| 交互 | 信号与边界 |
+| --- | --- |
+| 顺时针 / 逆时针旋转、相对增减步数 | 根据 A/B 两相变化解码方向并累计计数；仍需消抖与正确解码，机械一格与软件一步的对应关系需按型号和解码方式确定。 |
+| 按下 / 松开 | 读取独立按键的开关状态；仅适用于带按键且已接线的型号，仍需消抖。 |
+
+#### 需软件组合识别
+
+| 交互 | 识别方式 |
+| --- | --- |
+| 单击、双击、多击 | 对按下 / 松开序列计数，并判断点击间隔；可使用 `espressif/button` 的相应事件。 |
+| 短按、长按、持续按住 | 根据按压持续时间及阈值识别；可使用 `espressif/button` 的长按事件。 |
+| 按住旋转、长按后旋转 | 应用层组合按键状态、按压时长与旋转事件；需要协调点击、长按与旋转的事件优先级。 |
+| 快转 / 慢转、快速粗调 / 慢速细调 | 根据单位时间内的计数或相邻事件间隔估算转速，再映射调整步长；精度受采样和丢脉冲影响。 |
+| 连续转动、反向回拧、停止转动 | 根据方向、累计增量与无新旋转事件的超时判断；停转需要软件定义等待时长。 |
+| 数值上限 / 下限、相对计数回零 | 使用软件计数与范围判断；`knob` 提供计数限值及回零事件，这里的零位是软件计数零点。 |
+
+#### 无法仅靠普通 EC11 直接实现
+
+| 交互或能力 | 所需的额外硬件或条件 |
+| --- | --- |
+| 仅触摸旋钮、滑动、多点触控、悬停 | 需要电容触摸、触控屏或其他传感器。 |
+| 感知按压力度、区分轻压 / 重压、连续测量按压深度 | 普通按键只提供开 / 关状态，需要压力或位移传感器。 |
+| 侧推、摇杆倾斜、提拉检测 | 需要相应的多向开关、专用机构或传感器。 |
+| 上电即获知绝对角度、物理零位，或跟踪断电期间的转动 | 增量脉冲只反映相对变化，需要绝对式编码器或额外基准及检测方案。 |
+| 主动震动、可编程阻尼、主动回弹、可变机械限位 | 需要电机或其他执行器及驱动控制；EC11 自带的固定机械段落感不能由软件改变，软件数值限位也不会阻止旋钮继续转动。 |
+
+上述软件组合和硬件扩展属于能力参考，当前固件的实际支持范围以 [Basic Controls](#basic-controls) 为准。
+
+#### 乐鑫官方软件组件
+
+| 组件 | 用途 | 官方链接 |
+| --- | --- | --- |
+| `espressif/knob` | A/B 两相软件解码，提供左右旋转、计数上 / 下限与计数回零事件。 | [组件注册表](https://components.espressif.com/components/espressif/knob) · [源码](https://github.com/espressif/esp-iot-solution/tree/master/components/knob) · [文档](https://docs.espressif.com/projects/esp-iot-solution/zh_CN/latest/input_device/knob.html) |
+| `espressif/button` | 处理独立按键，支持按下、松开、单击、双击、多击及长按等事件；与旋转组合的手势由应用层实现。 | [组件注册表](https://components.espressif.com/components/espressif/button) · [源码](https://github.com/espressif/esp-iot-solution/tree/master/components/button) · [文档](https://docs.espressif.com/projects/esp-iot-solution/zh_CN/latest/input_device/button.html) |
+
+`knob` 是低速软件解码方案，官方文档给出的适用范围为每秒少于 30 个脉冲，且不保证脉冲计数 100% 准确。需要更快或更精确的计数时，可使用 ESP32-S3 的[硬件 PCNT](https://docs.espressif.com/projects/esp-idf/zh_CN/v5.5.5/esp32s3/api-reference/peripherals/pcnt.html)，并按实际信号配置滤波与解码。以上组件作为开发参考，接入时需选择兼容版本并验证；此处仅补充文档。
+
+</details>
 
 
 ## New Features
