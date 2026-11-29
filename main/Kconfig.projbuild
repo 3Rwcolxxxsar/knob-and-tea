@@ -1,0 +1,14 @@
+menu "Tea Ritual hardware"
+
+    choice TEA_ENCODER_PUSH_PIN
+        prompt "OSPTEK Demo encoder push pin"
+        default TEA_ENCODER_PUSH_GPIO45
+
+        config TEA_ENCODER_PUSH_GPIO45
+            bool "GPIO45 (Demo V1.3)"
+
+        config TEA_ENCODER_PUSH_GPIO46
+            bool "GPIO46 (Demo V1.2)"
+    endchoice
+
+endmenu

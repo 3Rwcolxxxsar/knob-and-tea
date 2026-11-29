@@ -1,0 +1,11 @@
+.DS_Store
+.build-environment/
+build*/
+managed_components/
+captures/
+performance/
+__pycache__/
+*.pyc
+*.bin
+*.log
+sdkconfig.old
