@@ -1,6 +1,10 @@
 <div align="center">
   
-<h1>Knob & Tea</h1><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/knob-tea-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/knob-tea-header-light.svg">
+  <img src="assets/knob-tea-header-light.svg" alt="Knob &amp; Tea — pixel-art teapot and cup on a wooden tea stand" width="760">
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
   
@@ -9,8 +13,13 @@
 ![Category](https://img.shields.io/badge/Category-Interactive%20Art-purple?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
 
-**An interactive digital tea ritual powered by ESP32-S3, with rotary controls, touch interaction and real-time animation.**<br>
-将东方茶艺融入数字交互。转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。<br>
+<h3>An interactive digital tea ritual powered by ESP32-S3,<br>
+with rotary controls, touch interaction and real-time animation.</h3>
+
+<p>
+  <strong>将东方茶艺融入数字交互。</strong><br>
+  转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。
+</p>
 
 </div>
 

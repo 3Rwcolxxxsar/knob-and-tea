@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+<title id="title">Knob &amp; Tea</title><desc id="desc">Olive-green pixel art teapot and cup on a wooden tea stand. A digital tea ritual.</desc>
+<rect x="1" y="1" width="758" height="178" rx="15" fill="#10151B" stroke="#252C31"/>
+<g transform="translate(45 13) scale(4)" shape-rendering="crispEdges">
+<path fill="#4A3528" d="M0 31H56V35H0z M8 35H17V38H8z M39 35H49V38H39z"/>
+<path fill="#6B4F3B" d="M0 30H56V34H0z"/><path fill="#8A674D" d="M0 30H56V31H0z"/>
+<path fill="#4F5D40" d="M5 20H22V26H20V29H8V27H5z"/>
+<path fill="#6B7A5E" d="M6 20H20V26H18V28H9V26H6z"/>
+<path fill="#9AA889" d="M7 20H19V23H7z M8 23H10V26H8z"/>
+<path fill="#F6F2E6" d="M14 22H16V24H14z M12 24H14V26H12z"/>
+<path fill="#4F5D40" d="M24 15H27V17H30V19H34V23H29V22H27V20H25V18H23V15z"/>
+<path fill="#9AA889" d="M24 15H26V17H28V19H30V20H28V19H26V17H24z"/>
+<path fill="#4F5D40" fill-rule="evenodd" d="M45 16H54V18H56V26H54V28H47V25H53V19H47z"/>
+<path fill="#9AA889" d="M49 16H54V17H49z M54 18H55V25H54z"/>
+<path fill="#4F5D40" d="M34 14H45V16H48V19H50V26H48V29H32V27H30V19H32V16H34z"/>
+<path fill="#6B7A5E" d="M34 16H45V18H47V20H48V26H46V28H33V26H32V20H33z"/>
+<path fill="#84916A" d="M35 18H44V20H46V25H44V27H35V25H34V20H35z"/>
+<path fill="#9AA889" d="M35 18H42V19H35z M34 20H36V24H34z"/>
+<path fill="#4F5D40" d="M38 10H41V13H45V15H34V13H38z"/>
+<path fill="#9AA889" d="M36 13H44V14H36z"/>
+<path fill="#F6F2E6" d="M40 21H42V23H40z M38 23H40V25H38z M42 23H44V25H42z M40 25H42V27H40z"/>
+<rect fill="#9AA889" x="40" y="23" width="2" height="2"/>
+<path fill="#F6F2E6" d="M22 12H24V15H22z M20 10H22V12H20z M20 7H22V10H20z M22 5H24V7H22z M24 3H27V5H24z M29 1H31V3H29z M33 0H35V2H33z M12 15H14V18H12z M11 12H13V15H11z M13 10H15V12H13z M9 7H11V9H9z"/>
+</g>
+<path d="M303 34V146" stroke="#51585C" stroke-width="1"/>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+<text x="332" y="86" font-size="49" font-weight="700" letter-spacing="-1" fill="#F1F3F3">Knob &amp; Tea</text>
+<text x="335" y="123" font-size="15" font-weight="500" letter-spacing="4" fill="#C4CCB6">A DIGITAL TEA RITUAL</text>
+</g></svg>
