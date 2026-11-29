@@ -8,10 +8,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
   
-![Platform](https://img.shields.io/badge/Platform-ESP32--S3-blue?style=for-the-badge)
-![Framework](https://img.shields.io/badge/Framework-ESP--IDF-red?style=for-the-badge)
-![Category](https://img.shields.io/badge/Category-Interactive%20Art-purple?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-ESP32--S3-656D66?style=flat-square&labelColor=30363D)
+![Framework](https://img.shields.io/badge/Framework-ESP--IDF-656D66?style=flat-square&labelColor=30363D)
+![Category](https://img.shields.io/badge/Category-Interactive%20Art-656D66?style=flat-square&labelColor=30363D)
+![Status](https://img.shields.io/badge/Status-In%20Development-8C9A76?style=flat-square&labelColor=30363D)
 
 <h3>An interactive digital tea ritual powered by ESP32-S3,<br>
 with rotary controls, touch interaction and real-time animation.</h3>
