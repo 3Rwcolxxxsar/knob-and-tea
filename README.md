@@ -1,39 +1,41 @@
-# 东方茶艺 · Knob & Tea
-![Platform](https://img.shields.io/badge/Platform-ESP32--S3-blue)
-![Framework](https://img.shields.io/badge/Framework-ESP--IDF-red)
-![Category](https://img.shields.io/badge/Category-Interactive%20Art-purple)
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+<div align="center">
+  
+# Knob & Tea<br>
+**An interactive digital tea ritual powered by ESP32-S3, with rotary controls, touch interaction and real-time animation.**<br>
+将东方茶艺融入数字交互。转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。<br>
 
-**An interactive digital tea ritual powered by ESP32-S3, with rotary controls, touch interaction and real-time animation.**
+![Platform](https://img.shields.io/badge/Platform-ESP32--S3-blue?style=for-the-badge)
+![Framework](https://img.shields.io/badge/Framework-ESP--IDF-red?style=for-the-badge)
+![Category](https://img.shields.io/badge/Category-Interactive%20Art-purple?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
 
-将东方茶艺融入数字交互。转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。
+</div>
+
+\
+\
+\
+*基于 v1.5.0 代码生成的电脑端预览。动画在 ESP32-S3 设备端实时绘制，无需联网。*
 
 ## Overview
 本项目的硬件方案基于鱼鹰光电的[`ESP32-S3 Demo板`](https://github.com/osptek/devboard-esp32s3_demo)，配合AMOLED转接板使用，显示屏是[`2.14寸480*480 AMOLED`](https://github.com/osptek/display-tft-3.95inch-480x480)，全程无需额外焊接。软件使用鱼鹰光电的在线平台烧录。
 交互使用`ESP32-S3 Demo板`上的`EC11 旋转编码器`（按下、旋转）
 
-\
-
-
-
-
-*基于 v1.5.0 代码生成的电脑端预览。动画在 ESP32-S3 设备端实时绘制，无需联网。*
 
 ## New Features
 
 ### v1.5.0
 
-**High Pour · 高冲倒茶**
-通过连续转动旋钮，使茶壶由近杯低位逐渐过渡至高位倒茶，回拧旋钮即可收壶。
+- **High Pour · 高冲倒茶**<br>
+  通过连续转动旋钮，使茶壶由近杯低位逐渐过渡至高位倒茶，回拧旋钮即可收壶。
 
-**Water & Ripples · 水流与涟漪**
-实时呈现茶水流动、滴漏及液面涟漪，液体状态随操作变化。
+- **Water & Ripples · 水流与涟漪**<br>
+  实时呈现茶水流动、滴漏及液面涟漪，液体状态随操作变化。
 
-**Interactive View · 交互视角**
-通过触控拖动改变观察角度，从不同视角体验茶艺场景。
+- **Interactive View · 交互视角**<br>
+  通过触控拖动改变观察角度，从不同视角体验茶艺场景。
 
-**Water State · 水量状态**
-在注水与分茶场景之间切换时保留当前水量。
+- **Water State · 水量状态**<br>
+  在注水与分茶场景之间切换时保留当前水量。
 
 ## Basic Controls
 
