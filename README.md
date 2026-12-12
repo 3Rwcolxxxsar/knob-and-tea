@@ -30,10 +30,6 @@
 
 </div>
 
-\
-\
-\
-
 ## Overview
 本项目的硬件方案基于鱼鹰光电的[`ESP32-S3 Demo板`](https://github.com/osptek/devboard-esp32s3_demo)，配合AMOLED转接板使用，显示屏是[`2.14寸480*480 AMOLED`](https://github.com/osptek/display-tft-3.95inch-480x480)，全程无需额外焊接。软件使用鱼鹰光电的在线平台烧录。
 交互使用`ESP32-S3 Demo板`上的[`EC11 旋转编码器`](https://docs.espressif.com/projects/esp-iot-solution/zh_CN/latest/input_device/knob.html)（按下、旋转）
