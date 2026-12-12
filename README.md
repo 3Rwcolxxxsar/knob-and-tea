@@ -5,8 +5,6 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/knob-tea-header-light.svg">
   <img src="assets/knob-tea-header-light.svg" alt="Knob &amp; Tea — pixel-art teapot and cup on a wooden tea stand" width="760">
 </picture>
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
   
 ![Platform](https://img.shields.io/badge/Platform-ESP32--S3-656D66?style=flat-square&labelColor=30363D)
 ![Framework](https://img.shields.io/badge/Framework-ESP--IDF-656D66?style=flat-square&labelColor=30363D)
@@ -23,6 +21,7 @@
 <a href="https://zdoc.app/pt/3Rwcolxxxsar/knob-and-tea">Português</a> | 
 <a href="https://zdoc.app/ru/3Rwcolxxxsar/knob-and-tea">Русский</a>
 
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
 <p>
   <strong>将东方茶艺融入数字交互。</strong><br>
   转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。
