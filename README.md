@@ -5,6 +5,8 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/knob-tea-header-light.svg">
   <img src="assets/knob-tea-header-light.svg" alt="Knob &amp; Tea — pixel-art teapot and cup on a wooden tea stand" width="760">
 </picture>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
   
 ![Platform](https://img.shields.io/badge/Platform-ESP32--S3-656D66?style=flat-square&labelColor=30363D)
 ![Framework](https://img.shields.io/badge/Framework-ESP--IDF-656D66?style=flat-square&labelColor=30363D)
@@ -21,7 +23,6 @@
 <a href="https://zdoc.app/pt/3Rwcolxxxsar/knob-and-tea">Português</a> | 
 <a href="https://zdoc.app/ru/3Rwcolxxxsar/knob-and-tea">Русский</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1500&color=8C9A76&center=true&vCenter=true&width=500&lines=A+moment+of+stillness.;Turn.+Pour.+Breathe." alt="Typing SVG">
 <p>
   <strong>将东方茶艺融入数字交互。</strong><br>
   转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。
@@ -32,7 +33,6 @@
 \
 \
 \
-*基于 v1.5.0 代码生成的电脑端预览。动画在 ESP32-S3 设备端实时绘制，无需联网。*
 
 ## Overview
 本项目的硬件方案基于鱼鹰光电的[`ESP32-S3 Demo板`](https://github.com/osptek/devboard-esp32s3_demo)，配合AMOLED转接板使用，显示屏是[`2.14寸480*480 AMOLED`](https://github.com/osptek/display-tft-3.95inch-480x480)，全程无需额外焊接。软件使用鱼鹰光电的在线平台烧录。
