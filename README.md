@@ -23,9 +23,6 @@
 <a href="https://zdoc.app/pt/3Rwcolxxxsar/knob-and-tea">Português</a> | 
 <a href="https://zdoc.app/ru/3Rwcolxxxsar/knob-and-tea">Русский</a>
 
-<h3>An interactive digital tea ritual powered by ESP32-S3,<br>
-with rotary controls, touch interaction and real-time animation.</h3>
-
 <p>
   <strong>将东方茶艺融入数字交互。</strong><br>
   转动旋钮，体验注水、分茶与高冲；滑动屏幕，从不同角度观察茶具与水流。
