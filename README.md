@@ -13,6 +13,16 @@
 ![Category](https://img.shields.io/badge/Category-Interactive%20Art-656D66?style=flat-square&labelColor=30363D)
 ![Status](https://img.shields.io/badge/Status-In%20Development-8C9A76?style=flat-square&labelColor=30363D)
 
+<!-- Keep these links. Translations will automatically update with the README. -->
+<a href="https://zdoc.app/de/3Rwcolxxxsar/knob-and-tea">Deutsch</a> | 
+<a href="https://zdoc.app/en/3Rwcolxxxsar/knob-and-tea">English</a> | 
+<a href="https://zdoc.app/es/3Rwcolxxxsar/knob-and-tea">Español</a> | 
+<a href="https://zdoc.app/fr/3Rwcolxxxsar/knob-and-tea">Français</a> | 
+<a href="https://zdoc.app/ja/3Rwcolxxxsar/knob-and-tea">日本語</a> | 
+<a href="https://zdoc.app/ko/3Rwcolxxxsar/knob-and-tea">한국어</a> | 
+<a href="https://zdoc.app/pt/3Rwcolxxxsar/knob-and-tea">Português</a> | 
+<a href="https://zdoc.app/ru/3Rwcolxxxsar/knob-and-tea">Русский</a>
+
 <h3>An interactive digital tea ritual powered by ESP32-S3,<br>
 with rotary controls, touch interaction and real-time animation.</h3>
 
